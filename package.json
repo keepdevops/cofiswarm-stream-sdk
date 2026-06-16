@@ -1,0 +1,7 @@
+{
+  "name": "@keepdevops/cofiswarm-stream-sdk",
+  "version": "0.1.0",
+  "private": true,
+  "types": "typescript/events.ts",
+  "files": ["spec/", "typescript/", "fixtures/"]
+}
